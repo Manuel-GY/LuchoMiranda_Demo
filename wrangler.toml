@@ -1,0 +1,8 @@
+name = "lucho-miranda-demo"
+compatibility_date = "2026-08-14"
+pages_build_output_dir = "public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "lucho-events"
+database_id = "078f57c7-93f6-4f10-87c2-80cbc90739a3"
